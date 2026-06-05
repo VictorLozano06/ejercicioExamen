@@ -1,0 +1,8 @@
+CREATE DATABASE IF NOT EXISTS ejercicio_examen;
+USE ejercicio_examen;
+
+CREATE TABLE IF NOT EXISTS usuarios (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nombre VARCHAR(100) NOT NULL,
+    email VARCHAR(150) NOT NULL
+);
